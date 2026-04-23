@@ -1,0 +1,70 @@
+Datasets100:
+1. Selection sort time: 0.000509
+2. Heap sort time: 0.001066
+3. Quick sort time: 0.000777
+4. Sort time: 0.000565
+
+
+Datasets200:
+1. Selection sort time: 0.001482
+2. Heap sort time: 0.002339
+3. Quick sort time: 0.001321
+4. Sort time: 0.001148
+
+
+Datasets500:
+1. Selection sort time: 0.00761
+2. Heap sort time: 0.007848
+3. Quick sort time: 0.004611
+4. Sort time: 0.003371
+
+
+Datasets1000:
+1. Selection sort time: 0.024721
+2. Heap sort time: 0.016143
+3. Quick sort time: 0.008603
+4. Sort time: 0.00782
+
+
+Datasets2000:
+1. Selection sort time: 0.099062
+2. Heap sort time: 0.035223
+3. Quick sort time: 0.015169
+4. Sort time: 0.011278
+
+
+Datasets5000:
+1. Selection sort time: 0.558764
+2. Heap sort time: 0.116286
+3. Quick sort time: 0.058618
+4. Sort time: 0.033763
+
+
+Datasets10000:
+1. Selection sort time: 2.34075
+2. Heap sort time: 0.232978
+3. Quick sort time: 0.120208
+4. Sort time: 0.074477
+
+
+Datasets20000:
+1. Selection sort time: 11.0813
+2. Heap sort time: 0.546539
+3. Quick sort time: 0.269735
+4. Sort time: 0.233357
+
+
+Datasets50000:
+1. Selection sort time: 108.39
+2. Heap sort time: 3.74577
+3. Quick sort time: 0.713908
+4. Sort time: 0.541978
+
+
+Datasets100000:
+1. Selection sort time: 398.412
+2. Heap sort time: 4.01457
+3. Quick sort time: 1.69054
+4. Sort time: 1.81393
+
+

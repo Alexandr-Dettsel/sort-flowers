@@ -1,0 +1,19 @@
+# OS / IDE
+.DS_Store
+Thumbs.db
+Desktop.ini
+.idea/
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.mypy_cache/
+
+# C++ build artifacts
+objects/
+*.o
+*.obj
+*.exe
+*.out
